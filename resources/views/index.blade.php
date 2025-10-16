@@ -89,10 +89,7 @@
       padding: 1.5rem 1rem;
       height: 100%;
     }
-    .jurusan-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
-    }
+    
     .jurusan-card img {
       object-fit: contain;
       width: 60%;

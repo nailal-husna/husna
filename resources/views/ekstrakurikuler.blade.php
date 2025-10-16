@@ -2,7 +2,7 @@
 <x-header/>
 <!-- SECTION EKSTRAKULIKULER -->
 <section class="container my-5">
-  <h2 class="text-center mb-5 fw-bold" style="color: #0d47a1;">Ekstrakurikuler</h2>
+  <h2 class="text-center mb-5 fw-bold" style="color: #000000;">Ekstrakurikuler</h2>
 
   <div class="d-flex flex-wrap justify-content-center gap-3">
     @foreach ($data as $item)
@@ -12,7 +12,7 @@
                class="card-img-top rounded-3 mx-auto mt-3"
                style="width: 120px; height: 120px; object-fit: cover;" >
           <div class="card-body">
-            <h6>{{ $item->nama }}</h6>
+            <h6>{{ $item->nama}}</h6>
           </div>
         </div>
       </div>

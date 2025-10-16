@@ -17,4 +17,9 @@ Route::get('/galeri', function () {
 
 });
 
+Route::get('/about', function () {
+    return view('tentang');
+
+});
+
 Route::get('/ekskul', [EkskulController::class, 'index']);

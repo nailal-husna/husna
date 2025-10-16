@@ -6,7 +6,7 @@
   <title>Website resmi SMKN 4 Tasikmalaya</title>
   
   <!-- Bootstrap CSS (CDN) -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
   
   <!-- Bootstrap Icons -->
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
@@ -100,7 +100,7 @@
             <a class="nav-link  {{ request()->is("galeri") ? "active" : false}}" aria-current="page" href="/galeri">Galeri </a>
         </li>
         <li class="nav-item">
-            <a class="nav-link  {{ request()->is("kontak") ? "active" : false}}" aria-current="page" href="/kontak">Kontak </a>
+            <a class="nav-link  {{ request()->is("about") ? "active" : false}}" aria-current="page" href="/about">About </a>
         </li>
     </div>
     </div>
